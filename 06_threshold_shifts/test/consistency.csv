@@ -1,0 +1,21 @@
+metric,contrast,groups,positive_groups,negative_groups,ci_excludes_zero_pos,ci_excludes_zero_neg,holm_significant,consistent
+primary_rms_matched,relu - current,9,8,1,4,0,0,positive
+primary_rms_matched,relu - history_fixed,9,8,1,4,0,0,positive
+primary_rms_matched,relu - history_learned,9,8,1,7,0,0,positive
+primary_rms_matched,relu - legacy_amrelu,9,1,8,0,2,0,negative
+primary_rms_matched,relu - previous,9,9,0,4,0,0,positive
+primary_rms_matched,relu - static,9,9,0,5,0,0,positive
+primary_rms_matched,static - current,9,3,6,2,1,0,no
+primary_rms_matched,static - history_fixed,9,2,7,0,2,0,negative
+primary_rms_matched,static - history_learned,9,4,5,0,0,0,no
+primary_rms_matched,static - previous,9,6,3,0,1,0,no
+secondary_unmatched,relu - current,9,6,3,0,1,0,no
+secondary_unmatched,relu - history_fixed,9,8,1,5,0,0,positive
+secondary_unmatched,relu - history_learned,9,9,0,7,0,0,positive
+secondary_unmatched,relu - legacy_amrelu,9,2,7,0,4,0,negative
+secondary_unmatched,relu - previous,9,8,1,4,0,0,positive
+secondary_unmatched,relu - static,9,9,0,7,0,0,positive
+secondary_unmatched,static - current,9,0,9,0,5,0,negative
+secondary_unmatched,static - history_fixed,9,2,7,0,4,0,negative
+secondary_unmatched,static - history_learned,9,3,6,0,0,0,no
+secondary_unmatched,static - previous,9,1,8,0,3,1,negative
